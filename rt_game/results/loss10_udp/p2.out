@@ -1,0 +1,21 @@
+Joined as player 1 (state over UDP)
+[P1] sent=21 recv=0 stale=0 see 0 players | last 1s: 0 pkts, avg latency 0.0 ms
+[P1] sent=41 recv=17 stale=0 see 1 players | last 1s: 17 pkts, avg latency 26.6 ms
+[P1] sent=61 recv=35 stale=0 see 1 players | last 1s: 18 pkts, avg latency 26.8 ms
+[P1] sent=81 recv=58 stale=0 see 2 players | last 1s: 23 pkts, avg latency 26.9 ms
+[P1] sent=101 recv=92 stale=0 see 2 players | last 1s: 34 pkts, avg latency 27.0 ms
+[P1] sent=121 recv=126 stale=0 see 2 players | last 1s: 34 pkts, avg latency 26.7 ms
+[P1] sent=141 recv=161 stale=0 see 2 players | last 1s: 35 pkts, avg latency 27.0 ms
+[P1] sent=161 recv=198 stale=0 see 2 players | last 1s: 37 pkts, avg latency 27.9 ms
+[P1] sent=181 recv=231 stale=0 see 2 players | last 1s: 33 pkts, avg latency 27.7 ms
+[P1] sent=201 recv=262 stale=0 see 2 players | last 1s: 31 pkts, avg latency 28.6 ms
+[P1] sent=221 recv=294 stale=0 see 2 players | last 1s: 32 pkts, avg latency 28.3 ms
+[P1] sent=241 recv=325 stale=0 see 2 players | last 1s: 31 pkts, avg latency 28.8 ms
+[P1] sent=261 recv=360 stale=0 see 2 players | last 1s: 35 pkts, avg latency 28.6 ms
+[P1] sent=281 recv=391 stale=0 see 2 players | last 1s: 31 pkts, avg latency 29.1 ms
+[P1] sent=301 recv=427 stale=0 see 2 players | last 1s: 36 pkts, avg latency 28.3 ms
+[P1] sent=321 recv=461 stale=0 see 2 players | last 1s: 34 pkts, avg latency 28.3 ms
+[P1] sent=341 recv=493 stale=0 see 2 players | last 1s: 32 pkts, avg latency 29.3 ms
+[P1] sent=361 recv=524 stale=0 see 2 players | last 1s: 31 pkts, avg latency 29.0 ms
+[P1] sent=381 recv=556 stale=0 see 2 players | last 1s: 32 pkts, avg latency 29.1 ms
+Saved 620 rows to /home/sky/netprog-2026/rt_game/results/loss10_udp/p2.csv

@@ -1,0 +1,22 @@
+Join attempt 1 failed (TimeoutError), retrying...
+Joined as player 3 (state over UDP)
+[P3] sent=21 recv=31 stale=0 see 2 players | last 1s: 31 pkts, avg latency 26.9 ms
+[P3] sent=41 recv=57 stale=0 see 2 players | last 1s: 26 pkts, avg latency 26.7 ms
+[P3] sent=61 recv=89 stale=0 see 2 players | last 1s: 32 pkts, avg latency 26.9 ms
+[P3] sent=81 recv=121 stale=0 see 2 players | last 1s: 32 pkts, avg latency 27.3 ms
+[P3] sent=101 recv=155 stale=0 see 2 players | last 1s: 34 pkts, avg latency 27.9 ms
+[P3] sent=121 recv=191 stale=0 see 2 players | last 1s: 36 pkts, avg latency 28.3 ms
+[P3] sent=141 recv=221 stale=0 see 2 players | last 1s: 30 pkts, avg latency 28.7 ms
+[P3] sent=161 recv=250 stale=0 see 2 players | last 1s: 29 pkts, avg latency 28.5 ms
+[P3] sent=181 recv=283 stale=0 see 2 players | last 1s: 33 pkts, avg latency 29.1 ms
+[P3] sent=201 recv=314 stale=0 see 2 players | last 1s: 31 pkts, avg latency 28.6 ms
+[P3] sent=221 recv=347 stale=0 see 2 players | last 1s: 33 pkts, avg latency 28.4 ms
+[P3] sent=241 recv=376 stale=0 see 2 players | last 1s: 29 pkts, avg latency 28.3 ms
+[P3] sent=261 recv=407 stale=0 see 2 players | last 1s: 31 pkts, avg latency 28.7 ms
+[P3] sent=281 recv=437 stale=0 see 2 players | last 1s: 30 pkts, avg latency 29.1 ms
+[P3] sent=301 recv=470 stale=0 see 2 players | last 1s: 33 pkts, avg latency 28.8 ms
+[P3] sent=321 recv=504 stale=0 see 2 players | last 1s: 34 pkts, avg latency 29.4 ms
+[P3] sent=341 recv=529 stale=0 see 2 players | last 1s: 25 pkts, avg latency 29.0 ms
+[P3] sent=361 recv=537 stale=0 see 2 players | last 1s: 8 pkts, avg latency 28.8 ms
+[P3] sent=381 recv=537 stale=0 see 2 players | last 1s: 0 pkts, avg latency 0.0 ms
+Saved 537 rows to /home/sky/netprog-2026/rt_game/results/loss10_udp/p3.csv

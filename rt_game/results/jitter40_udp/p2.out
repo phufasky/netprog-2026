@@ -1,0 +1,21 @@
+Joined as player 3 (state over UDP)
+[P3] sent=21 recv=35 stale=3 see 2 players | last 1s: 35 pkts, avg latency 106.4 ms
+[P3] sent=41 recv=74 stale=8 see 2 players | last 1s: 39 pkts, avg latency 106.8 ms
+[P3] sent=61 recv=114 stale=14 see 2 players | last 1s: 40 pkts, avg latency 111.5 ms
+[P3] sent=81 recv=153 stale=20 see 2 players | last 1s: 39 pkts, avg latency 101.2 ms
+[P3] sent=101 recv=195 stale=25 see 2 players | last 1s: 42 pkts, avg latency 113.4 ms
+[P3] sent=121 recv=234 stale=30 see 2 players | last 1s: 39 pkts, avg latency 107.3 ms
+[P3] sent=141 recv=274 stale=36 see 2 players | last 1s: 40 pkts, avg latency 105.2 ms
+[P3] sent=161 recv=315 stale=42 see 2 players | last 1s: 41 pkts, avg latency 109.4 ms
+[P3] sent=181 recv=354 stale=49 see 2 players | last 1s: 39 pkts, avg latency 106.8 ms
+[P3] sent=201 recv=396 stale=56 see 2 players | last 1s: 42 pkts, avg latency 109.6 ms
+[P3] sent=221 recv=434 stale=63 see 2 players | last 1s: 38 pkts, avg latency 111.5 ms
+[P3] sent=241 recv=476 stale=72 see 2 players | last 1s: 42 pkts, avg latency 110.0 ms
+[P3] sent=261 recv=515 stale=76 see 2 players | last 1s: 39 pkts, avg latency 106.2 ms
+[P3] sent=281 recv=555 stale=82 see 2 players | last 1s: 40 pkts, avg latency 110.4 ms
+[P3] sent=301 recv=595 stale=90 see 2 players | last 1s: 40 pkts, avg latency 109.6 ms
+[P3] sent=321 recv=635 stale=94 see 2 players | last 1s: 40 pkts, avg latency 105.6 ms
+[P3] sent=341 recv=675 stale=97 see 2 players | last 1s: 40 pkts, avg latency 105.6 ms
+[P3] sent=361 recv=716 stale=103 see 2 players | last 1s: 41 pkts, avg latency 96.8 ms
+[P3] sent=381 recv=755 stale=108 see 2 players | last 1s: 39 pkts, avg latency 106.7 ms
+Saved 794 rows to /home/sky/netprog-2026/rt_game/results/jitter40_udp/p2.csv

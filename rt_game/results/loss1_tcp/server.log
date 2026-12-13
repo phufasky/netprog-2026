@@ -1,0 +1,12 @@
+[03:37:21] TCP control listening on 0.0.0.0:7000
+[03:37:21] UDP state listening on 0.0.0.0:7001
+[03:37:22] Player 1 'p1' joined from ('10.0.0.1', 52322) (state over TCP)
+[03:37:22] Player 2 'p2' joined from ('10.0.0.2', 60190) (state over TCP)
+[03:37:22] Player 3 'p3' joined from ('10.0.0.3', 43390) (state over TCP)
+[03:37:26] players=3 relayed tcp=410 udp=0 bad=0
+[03:37:31] players=3 relayed tcp=1010 udp=0 bad=0
+[03:37:36] players=3 relayed tcp=1610 udp=0 bad=0
+[03:37:41] players=3 relayed tcp=2210 udp=0 bad=0
+[03:37:43] Player 1 left
+[03:37:44] Player 2 left
+[03:37:44] Player 3 left
